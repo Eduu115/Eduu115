@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on my web developer cicle End-of-Course Project<br>🌱 I’m currently learning Node.js / TypeScript / Python / Cybersecurity<br>
+🔭 I’m currently working on open-source projects/contributions, specially to the java comumunity!<br>🌱 I’m currently learning / C++ / Multi-Threading (python) | I'm mastering Java / DevOps <br>
 
 
 ## 🌐 Socials:
