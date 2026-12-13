@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on open-source projects/contributions, specially to the java comumunity!<br>🌱 I’m currently learning / C++ / Multi-Threading (python) | I'm mastering Java / DevOps <br>
+🔭 I’m currently working on open-source projects/contributions, specially to the java comumunity!<br>🌱 I’m currently learning / C++ / Multi-Threading (python) <br>🎓 I'm mastering Java / DevOps <br>
 
 
 ## 🌐 Socials:
